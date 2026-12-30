@@ -64,4 +64,3 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://palmettogroup.ai/sitemap.xml
